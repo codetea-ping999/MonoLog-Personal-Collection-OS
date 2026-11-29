@@ -1,8 +1,12 @@
 import { createServerClient } from "@supabase/ssr";
 import { type NextRequest, NextResponse } from "next/server";
 import type { Database } from "./database.types";
+import { isMockMode } from "@/lib/mock/mode";
 
 export async function updateSession(request: NextRequest) {
+  // Dummy-data mode has a fixed demo user and no sessions to refresh.
+  if (isMockMode()) return NextResponse.next({ request });
+
   let response = NextResponse.next({ request });
 
   const supabase = createServerClient<Database>(
