@@ -1,8 +1,13 @@
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "./database.types";
+import { createMockClient } from "@/lib/mock/client";
+import { isMockMode } from "@/lib/mock/mode";
 
-export async function createClient() {
+export async function createClient(): Promise<SupabaseClient<Database>> {
+  if (isMockMode()) return createMockClient() as unknown as SupabaseClient<Database>;
+
   const cookieStore = await cookies();
 
   return createServerClient<Database>(
