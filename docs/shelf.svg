@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340">
+<rect width="960" height="340" rx="20" fill="#19192f"/>
+<g font-family="Arial,sans-serif">
+<text x="36" y="51" fill="#fffaf1" font-weight="600" font-size="32">The midnight shelf</text>
+<text x="682" y="49" fill="#c4b4ff" font-weight="600" font-size="16">FICTIONAL COLLECTION</text>
+<g transform="translate(36 83)">
+<rect width="273" height="100" rx="9" fill="#ffab83"/>
+<circle cx="190" cy="50" r="39" fill="#19192f"/>
+<path d="M14 86L220 14" stroke="#fffaf1" stroke-width="4"/>
+</g>
+<text x="36" y="220" fill="#fffaf1" font-weight="600" font-size="26">Paper Comet</text>
+<text x="36" y="256" fill="#c4b4ff" font-weight="600" font-size="18">BOOK   /   Owned</text>
+<text x="36" y="299" fill="#fffaf1" font-weight="600" font-size="20">Rating   4 / 5</text>
+<g transform="translate(341 83)">
+<rect width="273" height="100" rx="9" fill="#91e0bb"/>
+<circle cx="144" cy="50" r="39" fill="#19192f"/>
+<path d="M14 86L176 14" stroke="#fffaf1" stroke-width="4"/>
+</g>
+<text x="341" y="220" fill="#fffaf1" font-weight="600" font-size="26">Moss Circuit</text>
+<text x="341" y="256" fill="#c4b4ff" font-weight="600" font-size="18">GAME   /   Wishlist</text>
+<text x="341" y="299" fill="#fffaf1" font-weight="600" font-size="20">Priority   High</text>
+<g transform="translate(646 83)">
+<rect width="273" height="100" rx="9" fill="#baa7ff"/>
+<circle cx="98" cy="50" r="39" fill="#19192f"/>
+<path d="M14 86L132 14" stroke="#fffaf1" stroke-width="4"/>
+</g>
+<text x="646" y="220" fill="#fffaf1" font-weight="600" font-size="26">Lilac Transit</text>
+<text x="646" y="256" fill="#c4b4ff" font-weight="600" font-size="18">MOVIE   /   Borrowed</text>
+<text x="646" y="299" fill="#fffaf1" font-weight="600" font-size="20">Tag   sci-fi</text>
+</g>
+</svg>
